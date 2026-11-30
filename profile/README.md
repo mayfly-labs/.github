@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" alt="Mayfly logo" width="112">
+  <img src="https://raw.githubusercontent.com/mayfly-labs/.github/main/profile/logo.png" alt="Mayfly logo" width="112">
 </p>
 
 <h1 align="center">Mayfly</h1>
@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mayfly-labs.dev"><img src="demo.webp" alt="Mayfly building a small app from a request" width="720"></a>
+  <a href="https://mayfly-labs.dev"><img src="https://raw.githubusercontent.com/mayfly-labs/.github/main/profile/demo.webp" alt="Mayfly building a small app from a request" width="720"></a>
 </p>
 
 ### Small apps for everyday life
